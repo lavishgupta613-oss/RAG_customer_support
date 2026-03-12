@@ -1,0 +1,13 @@
+Order Management, Shipping, and Delivery Policy
+
+Customers can place orders for electronic products through our online store by selecting the desired items, adding them to the cart, and completing the checkout process using a supported payment method. Once the order is successfully placed, customers receive an order confirmation message and order ID that can be used to track the purchase.
+
+Orders can typically be cancelled within a limited time window, usually before the product has been shipped from the warehouse. Customers can cancel the order from their account dashboard or by contacting customer support. If the order has already been shipped, cancellation may not be possible and the customer may need to request a return instead.
+
+Shipping timelines depend on the delivery location and product availability. Most orders are processed within 1 to 2 business days and delivered within 3 to 7 business days. Customers will receive tracking information once the order has been shipped so they can monitor the delivery status.
+
+Delivery delays may occasionally occur due to weather conditions, logistics issues, high order volume, or regional restrictions. In such cases, customers will be notified about the delay and the expected new delivery timeline.
+
+If a customer receives a damaged package, incorrect item, or missing product, they should report the issue within 48 hours of delivery. The support team may request photos or additional details to verify the issue before initiating a replacement or refund.
+
+Customers can track their order using the order ID and tracking link provided after shipment. If an order is marked as delivered but the customer did not receive it, they should contact support so the delivery partner can investigate the situation.

@@ -1,0 +1,13 @@
+Refund and Payment Policy
+
+Customers may request a refund for eligible products purchased from our electronics store if the product is returned within the allowed return window. Most products are eligible for return or refund within 7 to 10 days after delivery, provided the item is unused, undamaged, and returned in its original packaging along with all accessories, manuals, and proof of purchase. Once the returned item reaches our warehouse, it is inspected by the quality team before the refund is approved.
+
+Refunds are typically processed to the original payment method used during the purchase. This may include credit cards, debit cards, UPI, net banking, or digital wallets. After the refund is initiated, it may take 3 to 5 business days for the refunded amount to appear in the customer’s account depending on the bank or payment provider.
+
+Sometimes customers may experience duplicate payments while placing an order. This can happen if a customer clicks the payment button multiple times or if there is a network interruption during payment processing. In most cases, the system automatically detects duplicate transactions and refunds the extra amount within 3 to 5 business days.
+
+Customers may also encounter situations where a payment is deducted but the order confirmation is not received. In such cases, the payment gateway usually reverses the transaction automatically within a few business days. Customers are advised to wait during this period before attempting another payment.
+
+Refund requests may be rejected if the product shows signs of physical damage, missing components, tampered serial numbers, or misuse. Products marked as non-returnable or final sale are also not eligible for refunds unless they arrive damaged or defective.
+
+If customers do not receive the refund within the expected timeframe, they can contact customer support and provide details such as order ID, transaction ID, payment method, and purchase date so the support team can investigate the issue.
